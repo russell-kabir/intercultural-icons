@@ -1,0 +1,8 @@
+/* Intercultural Icons · shared site bar (each module keeps its own design) */
+.ii-bar{background:#0b1f23;color:#e9e2cf;font:500 .82rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid #26464b}
+.ii-bar .ii-in{width:min(1140px,calc(100% - 32px));margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:7px 0}
+.ii-bar a{color:#e9e2cf;text-decoration:none;padding:3px 0;border-bottom:2px solid transparent}
+.ii-bar a:hover,.ii-bar a[aria-current=page]{border-bottom-color:#e4b963;color:#fff}
+.ii-bar a:focus-visible{outline:2px solid #e4b963;outline-offset:3px}
+.ii-bar .ii-home{font:600 .9rem/1 Georgia,serif;letter-spacing:.02em;margin-right:auto;color:#f3d48f}
+@media print{.ii-bar{display:none}}
