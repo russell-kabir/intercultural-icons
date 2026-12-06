@@ -6,3 +6,14 @@
 .ii-bar a:focus-visible{outline:2px solid #e4b963;outline-offset:3px}
 .ii-bar .ii-home{font:600 .9rem/1 Georgia,serif;letter-spacing:.02em;margin-right:auto;color:#f3d48f}
 @media print{.ii-bar{display:none}}
+/* 日本語サポート toggle */
+.ii-bar .ja-toggle{font:600 .8rem/1 system-ui,sans-serif;color:#0b1f23;background:#e9e2cf;border:0;border-radius:14px;padding:5px 11px;cursor:pointer}
+.ii-bar .ja-toggle[aria-pressed=true]{background:#e4b963}
+.ii-bar .ja-toggle:focus-visible{outline:2px solid #e4b963;outline-offset:3px}
+.ja-g{display:none}
+html.ja-on .ja-g{display:block;font:400 .88rem/1.55 "Hiragino Sans","Yu Gothic","Meiryo",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#4b5a5c;margin-top:3px;font-style:normal}
+html.ja-on h1>.ja-g,html.ja-on h2>.ja-g,html.ja-on h3>.ja-g,html.ja-on h4>.ja-g{font-size:.95rem;font-weight:600;color:inherit;opacity:.78}
+html.ja-on .hero .ja-g,html.ja-on header .ja-g{color:inherit;opacity:.85}
+html.ja-on [data-ja]::after{content:" " attr(data-ja);font:400 .8em "Hiragino Sans","Yu Gothic","Meiryo",system-ui,sans-serif;opacity:.85}
+@media print{.ja-toggle{display:none}}
+html.ja-on .card.masked::before{content:"Answer the quiz question to reveal this card.\A クイズに答えると、このカードが表示されます。";white-space:pre-line}
