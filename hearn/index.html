@@ -179,7 +179,7 @@ function select(id,{push=true}={}){
   byId('previous').disabled=i===0;byId('next').disabled=i===items.length-1;
   for(const b of byId('stops').querySelectorAll('button'))b.setAttribute('aria-current',String(b.dataset.stop===id));
   for(const g of svg.querySelectorAll('[data-stop]')){const a=g.dataset.stop===id;g.classList.toggle('active',a);g.querySelector('.halo').setAttribute('visibility',a?'visible':'hidden');a?g.setAttribute('aria-current','true'):g.removeAttribute('aria-current')}
-  if(s.start&&views[view].map==='world'||s.start&&view==='japan'){setYear(s.start,false)}
+  if(s.start&&view!=='tales'){const y=Number(byId('year').value);if(!(s.start<=y&&y<=s.end))setYear(s.start,false);else setYear(y,false)}
   drawTrace(id);
   if(push&&mode==='explore'){try{history.replaceState(null,'','#'+view+'/'+id)}catch{}}
 }
